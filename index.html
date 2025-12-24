@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb On Off</title>
+</head>
+<style>
+    body{
+        background-color: aliceblue;
+    }
+
+    .button{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        border-radius: 8px;
+
+    }
+</style>
+<body>
+    <img src="bulb-off.png" alt="off" id="bulb">
+    <br> <br>
+    <button type="button" onclick="bulbOn()" class="button">
+        ON
+    </button>
+    <button type="button" onclick="bulbOff()" class="button">
+        OFF
+    </button>
+
+    <script>
+        const bulbElement = document.getElementById('bulb');
+        function bulbOn() {
+            bulbElement.src = "bulb-on.png";
+        }
+        function bulbOff() {
+            bulbElement.src = "bulb-off.png";
+        }
+    </script>
+</body>
+</html>
